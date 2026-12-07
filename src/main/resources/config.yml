@@ -1,0 +1,155 @@
+# Default language for players who have not chosen one, and for the console.
+# Available: tr, en, de, es, fr, ru, pt, zh
+default-language: en
+
+# Maximum number of bots alive at the same time.
+max-bots: 50
+
+bot:
+  # Which mob the bots are. One of: ZOMBIE, HUSK, SKELETON, WITHER_SKELETON.
+  type: ZOMBIE
+  # Show bots as player models (Minecraft 1.21.9 and newer). Older versions
+  # keep the plain mob. The model uses the default skins.
+  player-skin: true
+  # Walking speed multiplier.
+  speed: 1.0
+  # How close (in blocks) a bot must be to hit its target.
+  attack-range: 2.6
+  # Ticks between two hits (20 ticks = 1 second).
+  attack-interval-ticks: 12
+  # Followers stop when they are this close to the player they follow.
+  follow-distance: 3.0
+  # Whether bots drop their items and experience when they die.
+  drop-items: false
+
+# Announce "<bot> was slain by <killer>" and "<bot> left the game" when a bot dies.
+death-messages: true
+
+kit:
+  # givekit empties the player's inventory first, so the kit is an exact copy.
+  clear-inventory: true
+
+# A bot starts attacking a player who hits it.
+revenge-mode: true
+# Whether bots that are in a formation or on a march also take revenge.
+revenge-in-formation: false
+
+# Idle bots automatically attack the nearest survival/adventure player.
+auto-target:
+  enabled: false
+  radius: 16.0
+
+formation:
+  # How far in front of you the formation is placed (blocks).
+  front-offset: 3.0
+  # Distance between bots for the built-in shapes (blocks).
+  spacing: 2.0
+  # A bot that cannot reach its slot is teleported there after this many
+  # seconds. 0 turns this off.
+  teleport-after-seconds: 20
+
+march:
+  # How fast the army advances (blocks per second).
+  speed: 2.5
+  # The army waits if a bot is further than this from its slot (blocks).
+  max-lag: 6.0
+
+# Realistic player-style names for bots that are not named by hand. Each name
+# is 3-16 letters, digits or underscores. Add or remove names freely.
+names:
+  - Alex_Rivera
+  - Kaito_Mori
+  - Lukas_Weber
+  - Mateo_Silva
+  - Noah_Fischer
+  - Elias_Bauer
+  - Jonas_Keller
+  - Leon_Hartmann
+  - Felix_Brandt
+  - Tobias_Vogel
+  - Marco_Rossi
+  - Luca_Moretti
+  - Diego_Navarro
+  - Pablo_Ortega
+  - Hugo_Lambert
+  - Theo_Girard
+  - Louis_Dupont
+  - Nico_Petrov
+  - Ivan_Sokolov
+  - Dmitri_Volkov
+  - Artem_Kozlov
+  - Tiago_Costa
+  - Rafael_Santos
+  - Bruno_Almeida
+  - Emre_Yilmaz
+  - Burak_Demir
+  - Kerem_Aksoy
+  - Arda_Celik
+  - Mert_Kaya
+  - Can_Ozturk
+  - Yusuf_Aydin
+  - Ege_Sahin
+  - Oliver_Hayes
+  - Jack_Thornton
+  - Harry_Collins
+  - Ethan_Brooks
+  - Mason_Reed
+  - Logan_Pierce
+  - Caleb_Foster
+  - Owen_Barnes
+  - Liam_Walsh
+  - Aiden_Cross
+  - Dylan_Frost
+  - Ryan_Mercer
+  - Tyler_Banks
+  - Connor_Wells
+  - Nathan_Cole
+  - Jordan_Hale
+  - Max_Hoffmann
+  - Finn_Larsen
+  - Sven_Lindqvist
+  - Erik_Nilsson
+  - Anton_Berg
+  - Jakub_Nowak
+  - Marek_Dvorak
+  - Piotr_Zielinski
+  - Hiro_Tanaka
+  - Ren_Sato
+  - Yuki_Ito
+  - Wei_Zhang
+  - Jun_Park
+  - Min_Kim
+  - Tae_Choi
+  - Arjun_Mehta
+  - Omar_Haddad
+  - Karim_Nasser
+  - Zayd_Farouk
+  - Amir_Rahimi
+  - Ravi_Nair
+  - Aryan_Kapoor
+  - Kofi_Mensah
+  - Tariq_Hassan
+  - Cole_Dawson
+  - Blake_Harmon
+  - Grant_Sutton
+  - Wyatt_Booker
+  - Silas_Archer
+  - Jasper_Lowe
+  - Miles_Calder
+  - Ezra_Winters
+  - Chase_Monroe
+  - Reid_Parker
+  - Sam_Whitaker
+  - Ben_Ashford
+  - Joe_Maddox
+  - Dan_Kowalski
+  - Chris_Bennett
+  - Matt_Rowe
+  - xKyleR
+  - ItsMarcus
+  - NotTobi
+  - Jaxon_PvP
+  - Zeke_MC
+  - Ollie_Gaming
+  - ReidPlays
+  - TheRealJack

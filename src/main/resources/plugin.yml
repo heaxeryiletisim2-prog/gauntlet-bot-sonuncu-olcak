@@ -1,0 +1,22 @@
+name: GauntletBot
+version: ${version}
+main: com.gauntletbot.GauntletBot
+api-version: "1.21"
+description: Gauntlet Bot
+commands:
+  gauntlet:
+    description: Main Gauntlet Bot command
+    usage: /gauntlet help
+  formation:
+    description: Create and use bot formations
+    usage: /formation help
+  march:
+    description: March the bots forward in formation
+    usage: /march [formation|stop]
+permissions:
+  gauntletbot.language:
+    description: Allows changing your own language
+    default: true
+  gauntletbot.admin:
+    description: Allows spawning and controlling bots, formations and marches
+    default: op
